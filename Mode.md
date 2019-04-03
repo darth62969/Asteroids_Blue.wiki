@@ -5,4 +5,4 @@
 The mode class is the base class for making Modes
 
 ## Functions 
- * [virtual int step()](mode/step)
+ * [virtual int step()](mode::step)
