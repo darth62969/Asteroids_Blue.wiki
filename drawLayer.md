@@ -1,7 +1,7 @@
 # render::drawLayer(layer * lyr, point loc)
 ***
 
-##Description
+## Description
 Draws the layer
 sets fill color, then draws fill 
 sets line color, then draws line
